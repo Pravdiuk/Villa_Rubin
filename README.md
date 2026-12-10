@@ -8,7 +8,7 @@ Projekt je postavený na objektovém návrhu. Nejde o počet řádků, ale o to,
 
 ## 1. Spuštění
 
-Požadavky: C++20, CMake 3.26 nebo novější, kompilátor s podporou C++20.
+Požadavky: C++20, CMake 4.3 nebo novější, kompilátor s podporou C++20.
 
 ```bash
 cmake -S . -B build
