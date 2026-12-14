@@ -1,5 +1,5 @@
-#ifndef VILA\_RUBIN\_COMMAND\_PARSER\_H
-#define VILA\_RUBIN\_COMMAND\_PARSER\_H
+#ifndef VILA_RUBIN_COMMAND_PARSER_H
+#define VILA_RUBIN_COMMAND_PARSER_H
 #include "Direction.h"
 #include <string>
 enum class CommandType {
