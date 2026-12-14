@@ -13,10 +13,10 @@ Požadavky: C++20, CMake 4.3 nebo novější, kompilátor s podporou C++20.
 ```bash
 cmake -S . -B build
 cmake --build build
-./build/vila_rubin
+./build/VilaRubin
 ```
 
-Ve Windows s CLionem stačí otevřít `CMakeLists.txt` a spustit cíl `vila_rubin`.
+Ve Windows s CLionem stačí otevřít `CMakeLists.txt` a spustit cíl `VilaRubin`.
 
 ---
 
@@ -356,12 +356,12 @@ Příklad `CMakeLists.txt`:
 
 ```cmake
 cmake_minimum_required(VERSION 4.3)
-project(vila_rubin)
+project(VilaRubin LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-add_executable(vila_rubin
+add_executable(VilaRubin
     src/main.cpp
     src/Location.cpp
     src/World.cpp
@@ -370,7 +370,7 @@ add_executable(vila_rubin
     src/GameLoop.cpp
 )
 
-target_include_directories(vila_rubin PRIVATE include)
+target_include_directories(VilaRubin PRIVATE include)
 ```
 
 Při přidání nového souboru doplňte `CMakeLists.txt` i tento seznam.
