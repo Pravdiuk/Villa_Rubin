@@ -1,28 +1,29 @@
 
 
 #include "Location.h"
-Location::Location(const std::string& name,
-                   const std::string& description)
-    : m_name(name), m_description(description) {
+#include <iostream>
+Location::Location(std::string name, std::string description) : m_name(name), m_description(description) {
+    if (m_name.empty()) {
+        m_name = "neznamy";
+        std::cerr << "Chyba: Prazdny nazev lokace.\n";
+    }
 }
-const std::string& Location::name() const {
+std::string Location::name() const {
     return m_name;
 }
 
-const std::string& Location::description() const {
+std::string Location::description() const {
     return m_description;
 }
 
-void Location::setExit(Direction dir, Location* location) {
-    m_exits[dir] = location;
+void Location::connect(Direction dir, Location* target) {
+    if (target == nullptr) {
+        std::cerr << "Chyba: Cilova lokace je nullptr.\n";
+        return;
+    }
+    m_exits.at(static_cast<int>(dir)) = target;
 }
 
 Location* Location::exit(Direction dir) const {
-    auto it = m_exits.find(dir);
-
-    if (it != m_exits.end()) {
-        return it->second;
-    }
-
-    return nullptr;
+    return m_exits.at(static_cast<int>(dir));
 }
