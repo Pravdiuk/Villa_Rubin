@@ -41,6 +41,9 @@ Ve Windows s CLionem stačí otevřít `CMakeLists.txt` a spustit cíl `VilaRubi
 vila-rubin/
 ├── CMakeLists.txt
 ├── README.md
+└── docs/
+│   ├── Vila Rubín – UML diagram tříd.png
+│   ├── photo_2026-12-07_16-57-40.jpg
 ├── include/              hlavičky (.h)
 │   ├── Direction.h
 │   ├── Location.h
