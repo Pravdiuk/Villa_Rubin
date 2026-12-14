@@ -42,6 +42,7 @@ vila-rubin/
 ├── CMakeLists.txt
 ├── README.md
 └── docs/
+│   ├── mapa.jpg
 │   ├── Vila Rubín – UML diagram tříd.png
 │   └── photo_2026-12-07_16-57-40.jpg
 ├── include/              hlavičky (.h)
