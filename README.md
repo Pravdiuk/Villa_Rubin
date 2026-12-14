@@ -43,7 +43,7 @@ vila-rubin/
 ├── README.md
 └── docs/
 │   ├── Vila Rubín – UML diagram tříd.png
-│   ├── photo_2026-12-07_16-57-40.jpg
+│   └── photo_2026-12-07_16-57-40.jpg
 ├── include/              hlavičky (.h)
 │   ├── Direction.h
 │   ├── Location.h
@@ -58,9 +58,7 @@ vila-rubin/
 │   ├── Player.cpp
 │   ├── CommandParser.cpp
 │   └── GameLoop.cpp
-└── tests/                ručně psané testovací scénáře
-    └── scenare.txt
-```
+
 
 Pravidlo: jedna třída na jeden soubor. Hlavička `.h` obsahuje deklaraci, `.cpp` obsahuje definici.
 
