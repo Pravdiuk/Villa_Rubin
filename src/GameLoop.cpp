@@ -52,6 +52,10 @@ void GameLoop::handle(const ParsedCommand& command) {
         printLocation();
         return;
     }
+    if (command.type == CommandType::Help) {
+        showMenu();
+        return;
+    }
     if (command.type == CommandType::Quit) {
         m_running = false;
         return;
