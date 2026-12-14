@@ -24,9 +24,9 @@ Ve Windows s CLionem stačí otevřít `CMakeLists.txt` a spustit cíl `VilaRubi
 
 | Část | Odpovědná osoba | Stav |
 |---|---|---|
-| A – svět a lokace (`Location`, `World`) | Osoba A | rozpracováno |
-| B – hlavní smyčka, parser (`GameLoop`, `CommandParser`) | Osoba B | rozpracováno |
-| C – pohyb hráče (`Player`, `Direction`) | Osoba C | rozpracováno |
+| A – svět a lokace (`Location`, `World`) | Osoba A | hotovo pro první obhajobu |
+| B – hlavní smyčka, parser (`GameLoop`, `CommandParser`) | Osoba B | hotovo pro první obhajobu |
+| C – pohyb hráče (`Player`, `Direction`) | Osoba C | hotovo pro první obhajobu |
 | Předměty a inventář (`Item`, `Inventory`) | domluvit | zatím neplánováno |
 | Deník (`Journal`) | domluvit | zatím neplánováno |
 | NPC a dialogy (`NPC`) | domluvit | zatím neplánováno |
@@ -51,13 +51,13 @@ vila-rubin/
 │   ├── Player.h
 │   ├── CommandParser.h
 │   └── GameLoop.h
-├── src/                  implementace (.cpp)
-│   ├── main.cpp
-│   ├── Location.cpp
-│   ├── World.cpp
-│   ├── Player.cpp
-│   ├── CommandParser.cpp
-│   └── GameLoop.cpp
+└── src/                  implementace (.cpp)
+    ├── main.cpp
+    ├── Location.cpp
+    ├── World.cpp
+    ├── Player.cpp
+    ├── CommandParser.cpp
+    └── GameLoop.cpp
 
 
 Pravidlo: jedna třída na jeden soubor. Hlavička `.h` obsahuje deklaraci, `.cpp` obsahuje definici.
