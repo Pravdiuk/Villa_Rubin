@@ -32,7 +32,6 @@ Ve Windows s CLionem stačí otevřít `CMakeLists.txt` a spustit cíl `vila_rub
 | NPC a dialogy (`NPC`) | domluvit | zatím neplánováno |
 | Stav hry a konce (`GameState`) | domluvit | zatím neplánováno |
 
-První obhajoba vyžaduje části A, B a C. Druhá obhajoba doplňuje zbytek.
 
 ---
 
@@ -356,7 +355,7 @@ Příkazy se přepíší z `ParsedCommand` na polymorfní `Command` až po před
 Příklad `CMakeLists.txt`:
 
 ```cmake
-cmake_minimum_required(VERSION 3.26)
+cmake_minimum_required(VERSION 4.3)
 project(vila_rubin)
 
 set(CMAKE_CXX_STANDARD 20)
