@@ -1,6 +1,6 @@
 
-#ifndef VILLA_RUBIN_LOCATION_H
-#define VILLA_RUBIN_LOCATION_H
+#ifndef VILA_RUBIN_LOCATION_H
+#define VILA_RUBIN_LOCATION_H
 
 #include <string>
 #include <array>
