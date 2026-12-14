@@ -2,10 +2,8 @@
 #include "Location.h"
 #include "Player.h"
 #include "World.h"
-
 #include <iostream>
 #include <string>
-
 GameLoop::GameLoop()
     : m_world(new World()),
       m_player(nullptr),
@@ -13,14 +11,12 @@ GameLoop::GameLoop()
     m_world->loadMap();
     m_player = new Player(m_world->startLocation());
 }
-
 GameLoop::~GameLoop() {
     delete m_player;
     delete m_world;
     m_player = nullptr;
     m_world = nullptr;
 }
-
 void GameLoop::showMenu() const {
     std::cout << "--- Vila Rubin ===\n";
     std::cout << "Dostupne prikazy:\n";
@@ -30,18 +26,15 @@ void GameLoop::showMenu() const {
     std::cout << "  konec                        - ukonci hru\n";
     printLocation();
 }
-
 void GameLoop::printLocation() const {
     if (m_player == nullptr) {
         return;
     }
-
     Location* current = m_player->currentLocation();
     if (current == nullptr) {
         std::cout << "\nAktualni lokace neni k dispozici.\n";
         return;
     }
-
     std::cout << "\n" << current->name() << "\n";
     std::cout << current->description() << "\n";
 }
@@ -55,23 +48,18 @@ void GameLoop::handle(const ParsedCommand& command) {
         }
         return;
     }
-
     if (command.type == CommandType::Look) {
         printLocation();
         return;
     }
-
     if (command.type == CommandType::Quit) {
         m_running = false;
         return;
     }
-
     std::cout << "Nerozumim.\n";
 }
-
 void GameLoop::run() {
     showMenu();
-
     std::string line;
     while (m_running) {
         std::cout << "\n> ";
