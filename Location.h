@@ -3,23 +3,22 @@
 #define VILLA_RUBIN_LOCATION_H
 
 #include <string>
-#include <map>
+#include <array>
 #include "Direction.h"
 
 class Location {
 private:
     std::string m_name;
     std::string m_description;
-    std::map<Direction, Location*> m_exits;
+    std::array<Location* , 4> m_exits{};
 
 public:
-    Location(const std::string& name,
-             const std::string& description);
+    Location(std::string name, std::string description);
 
-    const std::string& name() const;
-    const std::string& description() const;
+    std::string name() const;
+    std::string description() const;
 
-    void setExit(Direction dir, Location* location);
+    void connect(Direction dir, Location* target);
     Location* exit(Direction dir) const;
 };
 

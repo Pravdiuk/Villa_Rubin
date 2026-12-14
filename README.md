@@ -32,7 +32,6 @@ Ve Windows s CLionem stačí otevřít `CMakeLists.txt` a spustit cíl `vila_rub
 | NPC a dialogy (`NPC`) | domluvit | zatím neplánováno |
 | Stav hry a konce (`GameState`) | domluvit | zatím neplánováno |
 
-První obhajoba vyžaduje části A, B a C. Druhá obhajoba doplňuje zbytek.
 
 ---
 
@@ -356,7 +355,7 @@ Příkazy se přepíší z `ParsedCommand` na polymorfní `Command` až po před
 Příklad `CMakeLists.txt`:
 
 ```cmake
-cmake_minimum_required(VERSION 3.26)
+cmake_minimum_required(VERSION 4.3)
 project(vila_rubin)
 
 set(CMAKE_CXX_STANDARD 20)
@@ -412,19 +411,10 @@ Až budou části spojené, přidejte sem další scénáře a jejich výsledky.
 
 ---
 
-## 16. Znám problémy a otevřené otázky
-
-- [ ] Jak se zachází s neplatným směrem v `CommandParser`, pokud uživatel napíše `jdi nahoru`?
-- [ ] Má `Player` konstruktor s `nullptr` skončit výjimkou, nebo jen chybou na `cerr`? Rozhodnout na cvičení.
-- [ ] Kde se načítá mapa: pevně v kódu v `loadMap()`, nebo ze souboru? Pro první obhajobu stačí pevně v kódu.
-- [ ] Kdo vypíše chybu, když `World::findLocation` nic nenajde? Navrhuje se `GameLoop`.
-
----
-
-## 17. Autoři
+## 16. Autoři
 
 | Část | Osoba |
 |---|---|
-| A – svět | doplnit |
-| B – smyčka a parser | doplnit |
-| C – pohyb | doplnit |
+| A – svět | Pravdiuk Artem |
+| B – smyčka a parser | Honcharov Bohdan |
+| C – pohyb | Shevaha Dmytro |
