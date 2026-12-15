@@ -12,12 +12,12 @@ class Location;
 class Player {
 private:
     Location* m_currentLocation;
-
+    Player(Location* start);
 public:
-    explicit Player(Location* start);
+    static Player* create(Location* start);
     ~Player() = default;
 
-    Location* currentLocation() const;
+    Location* getCurrentLocation() const;
     bool move(Direction dir);
 };
 
