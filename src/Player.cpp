@@ -1,30 +1,26 @@
 #include "Player.h"
 #include "Location.h"
-#include <iostream>
 
-Player::Player(Location* start) {
+
+Player* Player::create(Location* start) {
     if (start == nullptr) {
-        std::cerr << "Chyba: Hrac byl inicializovan bez startovni lokace (nullptr).\n";
-        m_currentLocation = nullptr;
-    } else {
-        m_currentLocation = start;
+        return nullptr; 
     }
+    return new Player(start);
 }
 
-Location* Player::currentLocation() const {
+Player::Player(Location* start)
+    : m_currentLocation(start) {
+}
+
+Location* Player::getCurrentLocation() const {
     return m_currentLocation;
 }
-
 bool Player::move(Direction dir) {
-    if (m_currentLocation == nullptr) {
-        return false;
+    Location* next = m_currentLocation->exit(dir);
+    if (next == nullptr) {
+        return false; // východ ve směru neexistuje, hráč zůstává
     }
-
-    Location* nextLocation = m_currentLocation->exit(dir);
-    if (nextLocation == nullptr) {
-        return false;
-    }
-
-    m_currentLocation = nextLocation;
+    m_currentLocation = next;
     return true;
 }
