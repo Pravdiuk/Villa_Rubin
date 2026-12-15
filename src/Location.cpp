@@ -8,11 +8,11 @@ Location::Location(std::string name, std::string description) : m_name(name), m_
         std::cerr << "Chyba: Prazdny nazev lokace.\n";
     }
 }
-std::string Location::name() const {
+std::string Location::getName() const {
     return m_name;
 }
 
-std::string Location::description() const {
+std::string Location::getDescription() const {
     return m_description;
 }
 
@@ -24,6 +24,6 @@ void Location::connect(Direction dir, Location* target) {
     m_exits.at(static_cast<int>(dir)) = target;
 }
 
-Location* Location::exit(Direction dir) const {
+Location* Location::getExit(Direction dir) const {
     return m_exits.at(static_cast<int>(dir));
 }
