@@ -15,11 +15,11 @@ private:
 public:
     Location(std::string name, std::string description);
 
-    std::string name() const;
-    std::string description() const;
+    std::string getName() const;
+    std::string getDescription() const;
 
     void connect(Direction dir, Location* target);
-    Location* exit(Direction dir) const;
+    Location* getExit(Direction dir) const;
 };
 
 
