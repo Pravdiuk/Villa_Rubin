@@ -6,7 +6,7 @@ World::World() : m_startIndex(-1) {
 }
 
 World::~World() {
-    for (int i = 0; i < locationCount(); i++) {
+    for (int i = 0; i < getLocationCount(); i++) {
         delete m_locations.at(i);
     }
 }
@@ -33,8 +33,8 @@ void World::loadMap() {
 }
 
 
-Location* World::startLocation() const {
-    if (m_startIndex < 0 || m_startIndex >= locationCount()) {
+Location* World::getStartLocation() const {
+    if (m_startIndex < 0 || m_startIndex >= getLocationCount()) {
         return nullptr;
 
     }
@@ -51,6 +51,6 @@ Location* World::findLocation(const std::string& name) const {
     return nullptr;
 
 }
-int World::locationCount() const{
+int World::getLocationCount() const{
     return static_cast<int>(m_locations.size());
 }
