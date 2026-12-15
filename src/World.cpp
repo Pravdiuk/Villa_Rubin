@@ -43,7 +43,7 @@ Location* World::getStartLocation() const {
 
 Location* World::findLocation(const std::string& name) const {
     for (Location* location : m_locations) {
-        if (location->name() == name) {
+        if (location-> getName() == name) {
             return location;
 
         }
