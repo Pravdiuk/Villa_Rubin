@@ -380,41 +380,7 @@ Při přidání nového souboru doplňte `CMakeLists.txt` i tento seznam.
 
 ---
 
-## 14. Testování
-
-Testy jsou zatím ručně. Hráč projde scénář a zkontroluje výstup.
-
-Scénář 1 – pohyb:
-
-| Krok | Vstup | Očekávaný výstup |
-|---|---|---|
-| 1 | (spuštění) | popis startovní lokace a menu |
-| 2 | `jdi sever` | popis severní lokace, pokud existuje východ |
-| 3 | `jdi jih` ze severní lokace, kde jih není | `Tudy nejde.` |
-| 4 | `napoveda` | seznam příkazů |
-| 5 | `neco` | `Nerozumím.` |
-| 6 | `konec` | program skončí |
-
-Scénář 2 – úklid paměti:
-
-| Krok | Akce | Ověření |
-|---|---|---|
-| 1 | spuštění a ukončení přes `konec` | žádné chyby při destrukci |
-
-Až budou části spojené, přidejte sem další scénáře a jejich výsledky.
-
----
-
-## 15. Práce v gitu
-
-- Každý člen commituje jen do svých souborů, nebo do souborů, které si předem domluvil.
-- Zpráva commitu popisuje změnu: `Location: přidán connect s kontrolou nullptr`, ne `update`.
-- Změna rozhraní (podpisu metody z sekce 11) je vždy samostatný commit a zmíněná v týmovém chatu.
-- Před každou obhajobou se větev musí zkompilovat a `main` musí fungovat.
-
----
-
-## 16. Autoři
+## 14. Autoři
 
 | Část | Osoba |
 |---|---|
