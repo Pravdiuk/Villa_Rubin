@@ -9,7 +9,12 @@ GameLoop::GameLoop()
       m_player(nullptr),
       m_running(true) {
     m_world->loadMap();
-    m_player = new Player(m_world->startLocation());
+
+    m_player = Player::create(m_world->getStartLocation());
+    if (m_player == nullptr) {
+        std::cerr << "Chyba: svet nema startovni lokaci, hra nemuze bezet.\n";
+        m_running = false;
+    }
 }
 GameLoop::~GameLoop() {
     delete m_player;
@@ -30,13 +35,13 @@ void GameLoop::printLocation() const {
     if (m_player == nullptr) {
         return;
     }
-    Location* current = m_player->currentLocation();
+    Location* current = m_player->getCurrentLocation();
     if (current == nullptr) {
         std::cout << "\nAktualni lokace neni k dispozici.\n";
         return;
     }
-    std::cout << "\n" << current->name() << "\n";
-    std::cout << current->description() << "\n";
+    std::cout << "\n" << current->getName() << "\n";
+    std::cout << current->getDescription() << "\n";
 }
 
 void GameLoop::handle(const ParsedCommand& command) {

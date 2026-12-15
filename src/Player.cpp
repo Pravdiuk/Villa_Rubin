@@ -17,7 +17,7 @@ Location* Player::getCurrentLocation() const {
     return m_currentLocation;
 }
 bool Player::move(Direction dir) {
-    Location* next = m_currentLocation->exit(dir);
+    Location* next = m_currentLocation->getExit(dir);
     if (next == nullptr) {
         return false; // východ ve směru neexistuje, hráč zůstává
     }

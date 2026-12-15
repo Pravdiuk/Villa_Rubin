@@ -12,6 +12,8 @@ private:
 public:
     GameLoop();
     ~GameLoop();
+    GameLoop(const GameLoop&) = delete;
+    GameLoop& operator=(const GameLoop&) = delete;
     void run();
     void showMenu() const;
     void handle(const ParsedCommand& command);
