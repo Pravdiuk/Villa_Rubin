@@ -76,7 +76,7 @@ Tyto pravidla platí pro všechny. Odchylky domluvte s týmem a zapište sem.
 | Atributy objektu | prefix `m_` | `m_currentLocation` |
 | Statické atributy | prefix `s_` (zatím se nepoužívají) | – |
 | Parametry | bez prefixu | `direction` |
-| Gettery | `const`, bez prefixu `get` | `name() const` |
+| Gettery | `const` | `name() const` |
 | Metody, které nic nemění | vždy `const` | `exit(Direction) const` |
 | Hlavičky | ochrana `#ifndef` / `#define` / `#endif` | viz níže |
 | Jmenné prostory | **žádný `using namespace` v hlavičce** | `std::string` |
