@@ -19,9 +19,9 @@ public:
     World& operator=(const World&) = delete;
 
     void loadMap();
-    Location* startLocation() const;
+    Location* getStartLocation() const;
     Location* findLocation(const std::string& name) const;
-    int locationCount() const;
+    int getLocationCount() const;
 
 
 };
